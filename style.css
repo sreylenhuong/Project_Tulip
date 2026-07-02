@@ -1,11 +1,45 @@
 body {
+    margin: 0;
     background-color: floralwhite;
+    font-family: Georgia, serif;
+}
+
+.app {
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.pages {
+    display: flex;
+    width: 500vw;
+    height: 100vh;
+}
+
+.page {
+    width: 100vw;
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
     text-align: center;
-    font-family: Georgia;
 }
-h1 {
-    color: palevioletred;    
+
+.card {
+    background-color: white;
+    width: 320px;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
 }
-p {
-    color: dimgray;
+.heart {
+    color: palevioletred;
+    font-size: 28px;
+}
+
+.countdown {
+    color: palevioletred;
+    margin: 24px 0;
 }
